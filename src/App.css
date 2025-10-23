@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+}
+
+.App nav {
+  background: #282c34;
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.App nav a, .App nav button {
+  color: white;
+  text-decoration: none;
+  background: #61dafb;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.form-container {
+  margin: 50px auto;
+  background: white;
+  padding: 30px;
+  width: 300px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.form-container input {
+  display: block;
+  width: 90%;
+  margin: 10px auto;
+  padding: 8px;
+}
+
+.form-container button {
+  background: #61dafb;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+}
